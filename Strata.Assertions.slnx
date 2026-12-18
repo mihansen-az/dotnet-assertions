@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Strata.Assertions/Strata.Assertions.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Strata.Assertions.Tests/Strata.Assertions.Tests.csproj" />
+  </Folder>
+</Solution>
