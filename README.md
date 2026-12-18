@@ -12,6 +12,8 @@ claims.Should().OnlyContain(x => x.Amount > 0);
 act.Should().Throw<ValidationException>().WithMessage("Claim * was rejected");
 ```
 
+> **Not published to NuGet.** This is reference code: clone the repo, or copy the source into your own solution and adapt it.
+
 ## Why it exists
 
 I wrote this because FluentAssertions went to a paid license: version 8, released in 2025, requires a commercial license for commercial use. Rather than pay for it or rewrite every test in plain `Assert` calls, I replaced the part our tests actually used (equality, comparisons, strings, collections and exceptions) with the same `Should()` style. Existing tests keep compiling after swapping the `using`, with no license cost.
